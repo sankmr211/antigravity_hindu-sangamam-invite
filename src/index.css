@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+    --font-sans: 'Inter', sans-serif;
+    --font-serif: 'Playfair Display', serif;
+
+    --color-saffron-500: #FF9933;
+    --color-saffron-600: #E68A00;
+
+    --color-gold-400: #FFD700;
+    --color-gold-500: #DAA520;
+
+    --color-offwhite: #F8F5F2;
+}
+
+/* Custom Utilities / Base styles */
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+}
+
+body {
+    background-color: var(--color-offwhite);
+    color: var(--color-gray-900);
+}
